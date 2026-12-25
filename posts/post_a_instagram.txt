@@ -1,0 +1,11 @@
+I do not write code on day one. I sit with you first.
+
+A forward deployed engineer works inside your world before touching a keyboard. For a Gulf energy operator or an aviation ground team, that means I learn your shift patterns, your safety rules, and the tools your crews already trust.
+
+Most software fails because it is built from a spec sheet. It ignores the person who has to use it at 3 a.m. in a control room. I avoid that by mapping the real work first. Then I build small and test it where the work happens.
+
+You get a tool that fits your day. Not a demo that looks good in a meeting.
+
+That is the value of sitting with the client before writing code.
+
+#ForwardDeployedEngineering #EnergyTech #AviationTech #GulfBusiness #ClientFirst
