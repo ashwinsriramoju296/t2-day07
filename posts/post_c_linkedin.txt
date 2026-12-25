@@ -1,0 +1,11 @@
+A computer vision pilot needs one number. Not a demo.
+
+In 30 days you can tell if it works. Pick one task your team does by hand. Measure how long it takes today. Run the model for two weeks. Measure again.
+
+The number is the time saved per task, or the errors caught per day. If that number does not move, stop the pilot. Do not add features. Do not extend the timeline.
+
+A good pilot is small and honest. It tests one thing in your real setting. It ends with a number you can defend in a budget meeting.
+
+Thirty days. One number. A clear yes or no. That is how to judge a computer vision pilot.
+
+#ComputerVision #AIPilot #IndustrialAI #QualityInspection #TechLeadership
